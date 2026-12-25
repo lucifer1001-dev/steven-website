@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "test": "tsc --noEmit",
-    "dev": "node init && next dev --webpack",
-    "build": "node init && next build",
-    "start": "node init && next start",
+    "dev": "next dev --webpack",
+    "build": "next build",
+    "start": "next start",
     "lint": "eslint ."
   },
   "dependencies": {
